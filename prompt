@@ -1,0 +1,164 @@
+Premium AVK Apartments Website Development Brief
+Project Overview
+Develop a high-end, responsive website for AVK Apartments as a single self-contained HTML file (inline HTML, CSS, and JS). It should evoke trust and desirability for prospective tenants, with the level of polish seen in luxury property landing pages. The site must look impressive on both desktop and mobile, with refined typography, tasteful animations, and buttery-smooth scroll. No external libraries, no external images.
+Brand Information
+Property Name: AVK Apartments (configurable via a variable)
+
+Tagline: Modern living in Mulugu’s premier new development
+
+Highlights: 12 brand-new 1BHK units, own transformer, round‑the‑clock water and lift, parking included, three ground-floor shops
+
+Primary CTA: Schedule a Visit
+
+Secondary CTA: Download Brochure
+
+Aesthetic & Layout Theme
+
+Style: Modern, sleek, and slightly cinematic; evokes confidence and quality
+
+Color Scheme: Soft dark base (charcoal/ink) with warmer accents (bronze, amber) to suggest comfort and reliability; subtle glassmorphism elements for cards
+
+Typography: Use system fonts but adjust tracking/leading/weights for a bespoke feel; implement a fluid type scale using clamp() for perfect scaling
+
+Grid: Responsive 12‑column layout with generous whitespace and consistent spacing tokens
+
+Technical Requirements: CSS variables for colors, spacing, and breakpoints; inline SVG icons; subtle animated backgrounds via Canvas/SVG to hint at modernity
+
+Polish & Effects
+
+Smooth section reveals with IntersectionObserver
+
+Hover/tap micro-interactions (e.g., cards raise and glow slightly)
+
+Subtle parallax on hero images or backgrounds
+
+Magnetic effect on primary buttons (mouse proximity transforms)
+
+Optional cursor glow in low-light mode
+
+Respect prefers-reduced-motion settings
+
+Website Sections
+Hero (Above the Fold)
+
+Split layout: left side contains property name, tagline, key bullet points (e.g., “12 brand-new 1BHKs”, “24/7 lift and water”, “Parking included”), and two CTAs (Schedule a Visit, Download Brochure). The right side shows an animated “building silhouette” or node network graphic via Canvas/SVG, lightly pulsing to represent constant power and reliability.
+
+Below: a trust bar featuring placeholder logos or icons for proximity to amenities (schools, market, bus stop).
+
+Property Details & Amenities
+
+Organized into interactive cards: one card per feature (e.g., “1BHK x 12 units”, “Own transformer”, “24/7 lift”, “24/7 water supply”, “Parking available”, “Ground-floor shops”). Each card includes an icon, a headline, and a few benefit bullet points. Clicking or tapping expands an accordion section with further details (e.g., “Own transformer means no load shedding during peak hours”). Cards tilt slightly and gain a neon edge on hover.
+
+Floor Plans & Unit Types
+
+A responsive slider showing the 1BHK floor plan. Each slide has the layout (rendered via SVG or CSS shapes) with the square footage and key dimensions labeled.
+
+Include a small caption stating that all units are unfurnished.
+
+Gallery
+
+Image carousel (vanilla JS) displaying photos of completed apartments, common areas, and exterior views. Use only images embedded directly in the HTML (base64 or inline SVG/CSS shapes) since external images are not allowed; to simulate realism, you can create abstract placeholders with gradients and overlays.
+
+Location & Nearby Amenities
+
+Section showing an illustration of the neighbourhood map and an interactive list of nearby conveniences (banks, schools, markets, hospitals) with inline icons.
+
+Add a small card or badge that highlights the GPS coordinates (as seen in your reference photos) and the address to reassure prospective tenants.
+
+Pricing & Availability
+
+Table or cards showing the current status of the 12 units (e.g., “Unit 101 – Available”, “Unit 102 – Booked”). Use toggles or collapse/expand to hide details if necessary.
+
+Pricing summaries for rental or sale (if applicable) with mini FAQ below.
+
+Why Choose AVK Apartments
+
+Three proof points (e.g., “Power reliability: own transformer ensures no outages,” “24/7 lift and water supply means convenience,” “Prime location: close to schools and markets”) displayed in a row of glass cards with icons.
+
+Include a short paragraph about the builder’s track record.
+
+Contact & Visit Scheduling
+
+A clean contact form with name, phone, email, and message fields.
+
+Alternatively, present “Schedule a Visit” as a modal with a calendar date/time picker (pure JS).
+
+Add micro-copy about privacy assurance (“We’ll never share your data”).
+
+Navigation & Header
+
+Sticky, semi-transparent header with property logo, navigation links, and theme toggle (dark vs. darker). A thin scroll progress bar runs along the top edge.
+
+Interactions & Effects (No External Libraries)
+
+Particle or abstract line network background (Canvas) behind hero section, operating at capped FPS with devicePixelRatio scaling.
+
+Reveal sections gently with fade/slide when scrolled into view.
+
+Magnetic buttons for CTAs.
+
+Built-in tooltips for icons or micro-copy (pure CSS/JS).
+
+Focus-trapped, accessible modals (closeable by Esc).
+
+Minimal but essential command palette (press “/” or Ctrl+K) to jump to any section.
+
+Scroll-to-top floating button with progress ring.
+
+Accessibility & Performance
+
+Use semantic HTML5 (landmarks: <header>, <nav>, <main>, <section>, <footer>).
+
+Ensure keyboard navigation with clear focus outlines and aria labels.
+
+Honor prefers-reduced-motion.
+
+Make Canvas/SVG elements crisp on HiDPI screens (scale by devicePixelRatio).
+
+Lazy-load heavier animations and throttle scroll/resize handlers to avoid reflow.
+
+SEO & Metadata
+
+Include <title>, meta description, and basic Open Graph/Twitter cards using gradient placeholders.
+
+Embed JSON-LD Organization and LocalBusiness schema inline.
+
+Provide a data-URL favicon (SVG) representing AVK Apartments.
+
+Content Guidelines
+
+Keep copy concise and benefits-oriented (e.g., focus on reliability, modern amenities, and location).
+
+Avoid fluff and cliches; emphasize measurable features (e.g., 24/7 services, dedicated transformer).
+
+Add a brief “Why us” section with proof points.
+
+JavaScript Structure
+
+Modularize functions: initCanvasBg(), initReveal(), initCards(), initCarousel(), openModal(), trapFocus(), scheduleVisit(), etc.
+
+Place tunable constants (colors, spacing, durations, number of units) at the top for easy customization.
+
+Deliverables
+
+A single HTML file containing all markup, styles, and scripts (with commented sections).
+
+At the bottom of the file, a “Customization Guide” comment block explaining how to change colors, fonts, features, unit statuses, pricing, and map details.
+
+A “TODO” list (embedding forms backend, integrating analytics, linking to a CMS) also within the comment block.
+
+Use no external dependencies or images; all icons must be inline SVG; all visuals must be created with CSS/SVG/Canvas only.
+
+Extra Polish Features
+
+Command palette (press “/” or Ctrl+K) to jump to sections.
+
+A subtle animated text shimmer on the hero headline on first load.
+
+Floating chat or inquiry icon that opens the contact form.
+
+This brief should help a developer understand the scope, style, and functionality needed to create a polished, self-contained website for AVK Apartments that reflects the building’s features and modern appeal.
+
+address location: H.NO 6-142, gollawada, near navata transport, mulu, telangana - 506343
+
+important point: the building has 2 floors, each floor has 6 rooms. ground floor has  3 shops, parking
